@@ -31,7 +31,7 @@
     if (!searchResults) return;
     const query = (q || '').trim().toLowerCase();
     if (!query) {
-      searchResults.innerHTML = '<div class="empty">输入日期、名字、群名，或者某个梗</div>';
+      searchResults.innerHTML = '<div class="empty">输入日期、名字、QQ 号、群名，或者某个梗</div>';
       return;
     }
     const items = (searchData || []).filter((item) => {
@@ -68,6 +68,8 @@
 
   const openSearchBtn = $('#search-open');
   if (openSearchBtn) openSearchBtn.addEventListener('click', openSearch);
+  const peopleQqBtn = $('#people-qq-search');
+  if (peopleQqBtn) peopleQqBtn.addEventListener('click', openSearch);
   if (modal) {
     modal.addEventListener('click', (e) => {
       if (e.target === modal) closeSearch();

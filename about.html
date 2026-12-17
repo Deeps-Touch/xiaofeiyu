@@ -8,17 +8,17 @@
 <meta name="theme-color" content="#0b1d3a">
 <base href="/xiaofeiyu/">
 <title>关于 · 小肥鱼档案馆</title>
-<meta name="description" content="小肥鱼档案馆是什么、公开版和主人模式怎么区分。">
+<meta name="description" content="小肥鱼档案馆是什么、公开范围和隐私边界。">
 <link rel="canonical" href="https://deeps-touch.github.io/xiaofeiyu/about.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="小肥鱼档案馆">
 <meta property="og:title" content="关于 · 小肥鱼档案馆">
-<meta property="og:description" content="小肥鱼档案馆是什么、公开版和主人模式怎么区分。">
+<meta property="og:description" content="小肥鱼档案馆是什么、公开范围和隐私边界。">
 <meta property="og:url" content="https://deeps-touch.github.io/xiaofeiyu/about.html">
 <meta property="og:image" content="https://deeps-touch.github.io/xiaofeiyu/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="关于 · 小肥鱼档案馆">
-<meta name="twitter:description" content="小肥鱼档案馆是什么、公开版和主人模式怎么区分。">
+<meta name="twitter:description" content="小肥鱼档案馆是什么、公开范围和隐私边界。">
 <meta name="twitter:image" content="https://deeps-touch.github.io/xiaofeiyu/assets/og.jpg">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -34,8 +34,7 @@
     </a>
     <nav class="nav" aria-label="主导航"><a class="" href="index.html">首页</a><a class="" href="calendar.html">日历</a><a class="" href="diary.html">日记</a><a class="" href="reports.html">日报</a><a class="" href="stickers.html">表情包</a><a class="" href="people.html">群友</a><a class="" href="groups.html">群</a><a class="" href="stats.html">数据</a><a class="on" href="about.html" aria-current="page">关于</a></nav>
     <div class="top-actions">
-      <button class="icon-btn" id="search-open" type="button" aria-label="全站搜索">搜索</button>
-      <a class="icon-btn" href="master.html" aria-label="主人模式">🔒<span class="label">主人</span></a>
+      <button class="icon-btn" id="search-open" type="button" aria-label="全站搜索，可按 QQ 号">搜索</button>
     </div>
   </div>
 </header>
@@ -55,13 +54,13 @@
   </div>
   <div class="card">
     <div class="kicker">Public</div>
-    <h3>公开脱敏版</h3>
-    <p>公开页不显示 QQ 号、不显示费用和后台字段，群友用稳定的匿名 ID 展示。公开日记也只保留群聊记录，主人私聊与后台记录不公开；完整原始数据放在私有仓库。</p>
+    <h3>公开完整版</h3>
+    <p>这个站是完整公开版：完整日记、完整日报（含和本鱼、费用和后台字段）、原始昵称和 QQ 号都在这里。主人明确说过不用去敏，所以站内不再做隐藏处理。</p>
   </div>
   <div class="card">
-    <div class="kicker">Master</div>
-    <h3>主人模式</h3>
-    <p>主人输入密码后，可以在浏览器里解密一份 QQ 索引。密码和数据都不经过服务器；忘了密码就重新生成加密文件。</p>
+    <div class="kicker">QQ</div>
+    <h3>按 QQ 查群友</h3>
+    <p>右上角搜索框支持输入 QQ 号，直接跳到该群友的档案页。好感榜仍只展示全站前 100 和各群前 20 / 30，但全部 218 位群友都有独立页面。</p>
   </div>
   <div class="card">
     <div class="kicker">Daily</div>
@@ -71,7 +70,7 @@
   <div class="card">
     <div class="kicker">Backup</div>
     <h3>源码与还原</h3>
-    <p>机器人源码、完整日记、日报、表情包元数据和站点生成脚本都备份在私有 GitHub 仓库里，按文档可以从零还原。公开站只发布脱敏后的静态页，完整日记可在主人模式解锁查看。</p>
+    <p>机器人源码、完整日记、日报、表情包元数据、站点生成脚本和后台状态都备份在私有 GitHub 仓库里，按文档可以从零还原。公开站发布的是完整公开版；原始群聊天日志和私有聊天记录仍不在公开站里。</p>
   </div>
 </div>
 <section class="section">
@@ -90,7 +89,7 @@
     <a class="card" href="people.html">
   <div class="kicker">People</div>
   <h3>🫧 群友榜</h3>
-  <p>全局前 100 和各群前排</p>
+  <p>全局前 100、各群前排和 QQ 查询</p>
 </a>
     <a class="card" href="groups.html">
   <div class="kicker">Groups</div>
@@ -114,16 +113,16 @@
 </main>
 <footer class="footer">
   <div class="wrap footer-inner">
-    <div>🐳 小肥鱼档案馆 · 公开脱敏版 · 每天自动更新<br><span class="small">数据截至 2026-12-17 · 由本鱼和一段零 token 的脚本一起维护</span></div>
+    <div>🐳 小肥鱼档案馆 · 公开完整版 · 每天自动更新<br><span class="small">数据截至 2026-12-17 · 由本鱼和一段零 token 的脚本一起维护</span></div>
     <div class="footer-links">
-      <a href="feed.xml">RSS</a> · <a href="master.html">主人模式</a> · <a href="about.html">关于</a> · <a href="https://deeps-touch.github.io/jiangxi-kig-memorial/" target="_blank" rel="noopener">旧墓碑</a>
+      <a href="feed.xml">RSS</a> · <a href="about.html">关于</a> · <a href="https://deeps-touch.github.io/jiangxi-kig-memorial/" target="_blank" rel="noopener">旧墓碑</a>
     </div>
   </div>
 </footer>
 <div class="modal" id="search-modal" aria-hidden="true">
   <div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">
     <div class="modal-head">
-      <input id="search-input" type="search" placeholder="搜索日期、名字、群名、梗…" autocomplete="off">
+      <input id="search-input" type="search" placeholder="搜索日期、名字、QQ 号、群名、梗…" autocomplete="off">
       <button class="modal-close" id="search-close" type="button">关闭</button>
     </div>
     <div class="search-results" id="search-results"></div>
