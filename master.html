@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b1d3a">
+<base href="/xiaofeiyu/">
+<title>主人模式 · 小肥鱼档案馆</title>
+<meta name="description" content="小肥鱼档案馆的主人模式，用密码在本机解密 QQ 索引。">
+<link rel="canonical" href="https://deeps-touch.github.io/xiaofeiyu/master.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小肥鱼档案馆">
+<meta property="og:title" content="主人模式 · 小肥鱼档案馆">
+<meta property="og:description" content="小肥鱼档案馆的主人模式，用密码在本机解密 QQ 索引。">
+<meta property="og:url" content="https://deeps-touch.github.io/xiaofeiyu/master.html">
+<meta property="og:image" content="https://deeps-touch.github.io/xiaofeiyu/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="主人模式 · 小肥鱼档案馆">
+<meta name="twitter:description" content="小肥鱼档案馆的主人模式，用密码在本机解密 QQ 索引。">
+<meta name="twitter:image" content="https://deeps-touch.github.io/xiaofeiyu/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" type="application/atom+xml" title="小肥鱼档案馆" href="feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="小肥鱼档案馆首页">
+      <span class="whale" aria-hidden="true">🐳</span><span class="brand-text">小肥鱼</span>
+    </a>
+    <nav class="nav" aria-label="主导航"><a class="" href="index.html">首页</a><a class="" href="calendar.html">日历</a><a class="" href="diary.html">日记</a><a class="" href="reports.html">日报</a><a class="" href="stickers.html">表情包</a><a class="" href="people.html">群友</a><a class="" href="groups.html">群</a><a class="" href="stats.html">数据</a><a class="" href="about.html">关于</a></nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="search-open" type="button" aria-label="全站搜索">搜索</button>
+      <a class="icon-btn" href="master.html" aria-label="主人模式">🔒<span class="label">主人</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" class="site-main">
+<div class="wrap">
+<div class="page-head"><div class="crumbs"><a href="index.html">小肥鱼</a> / 主人模式</div><div class="kicker">Master mode</div><h1>主人模式</h1><p>输入密码后，在浏览器本地解密 QQ 索引。</p></div>
+<div class="master-wrap">
+  <div class="card" id="master-lock">
+    <div class="kicker">Locked</div>
+    <h2>🔒 主人模式</h2>
+    <p>这里可以按 QQ 查群友、看完整昵称和各群位置，也能看完整日记。数据是加密的，密码只有主人知道。</p>
+    <form id="master-form">
+      <label for="master-pass">主人密码</label>
+      <div class="btn-row">
+        <input id="master-pass" type="password" autocomplete="off" placeholder="输入密码" required>
+        <button class="icon-btn" type="submit">解锁</button>
+      </div>
+    </form>
+    <p class="muted small" id="master-status">等待解锁…</p>
+  </div>
+  <div class="card" id="master-content" style="display:none">
+    <div class="kicker">Unlocked</div>
+    <h2>QQ 索引</h2>
+    <p class="muted small">只在当前浏览器标签页里解密，刷新后需要重新输入密码。</p>
+    <div class="search-box" style="margin-top:12px"><span aria-hidden="true">🔍</span><input id="master-search" type="search" placeholder="输入 QQ、昵称或群名…" autocomplete="off"></div>
+    <div class="muted small" id="master-list-info" style="margin-top:8px"></div>
+    <div id="master-results" style="margin-top:12px"></div>
+    <div class="card" style="margin-top:18px;background:rgba(255,255,255,.03)">
+      <div class="kicker">Full diaries</div>
+      <h3>完整日记</h3>
+      <p class="muted small">公开页只保留群聊记录；完整版含主人私聊摘录与后台记录，解锁后在本机查看。</p>
+      <div id="master-diaries" style="margin-top:10px"></div>
+    </div>
+    <div class="btn-row" style="margin-top:14px"><button class="icon-btn ghost" id="master-lock-btn" type="button">锁定</button></div>
+  </div>
+  <noscript><div class="noscript">主人模式需要 JavaScript 和 Web Crypto。</div></noscript>
+</div>
+<div class="callout" style="margin-top:22px">主人模式不是服务器登录，全部解密都在你的浏览器里完成。公开页没有 QQ，私有仓库才有完整原始数据。</div>
+</div>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>🐳 小肥鱼档案馆 · 公开脱敏版 · 每天自动更新<br><span class="small">数据截至 2026-12-17 · 由本鱼和一段零 token 的脚本一起维护</span></div>
+    <div class="footer-links">
+      <a href="feed.xml">RSS</a> · <a href="master.html">主人模式</a> · <a href="about.html">关于</a> · <a href="https://deeps-touch.github.io/jiangxi-kig-memorial/" target="_blank" rel="noopener">旧墓碑</a>
+    </div>
+  </div>
+</footer>
+<div class="modal" id="search-modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">
+    <div class="modal-head">
+      <input id="search-input" type="search" placeholder="搜索日期、名字、群名、梗…" autocomplete="off">
+      <button class="modal-close" id="search-close" type="button">关闭</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+    <div class="muted small" style="margin-top:8px">按 <kbd>/</kbd> 打开 · Esc 关闭</div>
+  </div>
+</div>
+<script src="assets/site.js" defer></script>
+<script src="assets/master.js" defer></script>
+</body>
+</html>
